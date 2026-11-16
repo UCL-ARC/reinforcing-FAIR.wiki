@@ -18,15 +18,13 @@ An awareness of FAIR
 
 ## Lesson Learning Objectives
 
-FIXME fill in the block below with learning objectives for your whole lesson.
-
 ### Learning Objectives
 After following this lesson, learners will be able to:
  
-* objective 1
-* objective 2
-* ...
-* objective N
+* Summarise the similarities and differences between FAIR and Open Science
+* Describe similarities and differences between reproducibility, replicability and robustness (3Rs)
+* Describe how FAIR supports reproducibility, replicability and robustness
+* Select suitable FAIR approaches for their data, software and methods
 
 
 ### Notes
@@ -40,28 +38,68 @@ Topics identified in the initial consultation around course content included:
   * Software
   * Methods
 
-
 ## Data Set/Narrative
 
-FIXME add notes about any criteria you used when choosing a data set and/or narrative for your lesson.  
+There is no specific data set for this lesson. 
+
+The narrative will be based around a biomedical research study to align with the cohort.
 
 * Which datasets and narratives did you consider?
 * How and why did you choose between them?
 * What implications do you think your choice of dataset and/or narrative will have for the design and further implementation of your lesson?
 
-
 ## Episodes
 
-FIXME use this section to take notes as you create a list of episodes for your lesson. 
-After you have produced this list, assign one episode to each collaborator in your team.
-They will focus on this episode for the rest of this training.
-
+1. Introduction: FAIR, Open Science and Research Integrity
+2. The 3 Rs: Reproducibility, replication and robustness
+3. FAIR Data
+4. FAIR Software
+5. FAIR Methods
+6. Summary
 
 ### Episode Learning Objectives
-FIXME use the space below to draft a set of learning objectives for your episode.
+
+#### Introduction: FAIR, Open Science and Research Integrity
+After following this episode, learners will be able to:
+ 
+* Define FAIR
+* Define Open Science
+* Define research integrity
+* Describe synergies between FAIR, Open Science and Research Integrity
+
+#### The 3 Rs: Reproducibility, replication and robustness
+After following this episode, learners will be able to:
+ 
+* Define reproducibility, replication and robustness (3Rs) in the context of research
+* Describe how the 3Rs relate to research integrity
+* Describe the reproducibility crisis
 
 
-#### EPISODE TITLE
+#### FAIR Data
+After following this episode, learners will be able to:
+ 
+* objective 1
+* objective 2
+* ...
+* objective N
+
+#### FAIR Software
+After following this episode, learners will be able to:
+ 
+* objective 1
+* objective 2
+* ...
+* objective N
+
+#### FAIR Methods
+After following this episode, learners will be able to:
+ 
+* objective 1
+* objective 2
+* ...
+* objective N
+
+#### Summary
 After following this episode, learners will be able to:
  
 * objective 1
@@ -100,7 +138,18 @@ FIXME add questions and key points that summarise the most important messages of
 We typically aim to write the key points as answers to the questions.
 An episode typically answers 1-3 questions.
 
-### Episode Title
+### Introduction: FAIR, Open Science and Research Integrity
+#### Questions
+* Are FAIR and open the same?
+* What is research integrity?
+* What is the relationship between FAIR, open and research integrity?
+
+#### Key Points
+* This is the answer to question 1.
+* This is the answer to question 2.
+* etc.
+
+### The 3 Rs: Reproducibility, replication and robustness
 #### Questions
 * What question will be answered by keypoint 1?
 * What question will be answered by keypoint 2?
@@ -111,7 +160,49 @@ An episode typically answers 1-3 questions.
 * This is the answer to question 2.
 * etc.
 
+### FAIR Data
+#### Questions
+* What question will be answered by keypoint 1?
+* What question will be answered by keypoint 2?
+* etc.
 
+#### Key Points
+* This is the answer to question 1.
+* This is the answer to question 2.
+* etc.
+
+### FAIR Software
+#### Questions
+* What question will be answered by keypoint 1?
+* What question will be answered by keypoint 2?
+* etc.
+
+#### Key Points
+* This is the answer to question 1.
+* This is the answer to question 2.
+* etc.
+
+### FAIR Methods
+#### Questions
+* What question will be answered by keypoint 1?
+* What question will be answered by keypoint 2?
+* etc.
+
+#### Key Points
+* This is the answer to question 1.
+* This is the answer to question 2.
+* etc.
+
+### Summary
+#### Questions
+* What question will be answered by keypoint 1?
+* What question will be answered by keypoint 2?
+* etc.
+
+#### Key Points
+* This is the answer to question 1.
+* This is the answer to question 2.
+* etc.
 
 
 
