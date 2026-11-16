@@ -78,34 +78,30 @@ After following this episode, learners will be able to:
 #### FAIR Data
 After following this episode, learners will be able to:
  
-* objective 1
-* objective 2
-* ...
-* objective N
+* Describe what makes Data FAIR
+* Evaluate the FAIRness of a data set
+* Assess the FAIRness of their data
 
 #### FAIR Software
 After following this episode, learners will be able to:
  
-* objective 1
-* objective 2
-* ...
-* objective N
+* Describe what makes software FAIR
+* Evaluate the FAIRness of a software repositoty
+* Assess the FAIRness of their software
 
 #### FAIR Methods
 After following this episode, learners will be able to:
  
-* objective 1
-* objective 2
-* ...
-* objective N
+* Describe what makes methods FAIR
+* Describe pre-registration
+* Explain how pre-registration can support research integrity and the 3Rs
 
 #### Summary
 After following this episode, learners will be able to:
  
-* objective 1
-* objective 2
-* ...
-* objective N
+* Explain the phrase "as closed as neccessary, as open as possible"
+* Identify steps on how to improve the FAIRness of their data, software and methods
+
 
 
 ## Designing Exercises
