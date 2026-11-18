@@ -103,18 +103,38 @@ After following this episode, learners will be able to:
 * Identify steps on how to improve the FAIRness of their data, software and methods
 
 
-
 ## Designing Exercises
-FIXME use the space below to draft exercises to help you assess learners' progress towards the objectives you defined for your episode.
 
 ### Exercises
 
 #### Introduction: FAIR, Open Science and Research Integrity
 
-##### Exercise 1: Think, Pair, Share - What is FAIR?
+- Exercise 1: Think, Pair, Share - What is FAIR?
+
+- Exercise 2: Discussion - Similarities and differences between Open Science and FAIR
+
+- Exercise 3: Discussion - How does FAIR and Open science support research integrity?
+
+#### The 3 Rs: Reproducibility, replication and robustness
 
 ### Examples before exercises
 FIXME use this space to make some notes about examples/narrative you could use to demonstrate the skills/teach the knowledge that learners will need to complete the exercise(s) you designed above. 
+
+#### Introduction: FAIR, Open Science and Research Integrity
+
+- Introduction to lesson scenario
+- Exercise 1
+- What is FAIR
+- Unesco Open Science definition, what Open science involves
+- Exercise 2
+- FAIR is not equal to open
+- UK RIO research integrity framework
+- Exercise 3
+
+
+#### The 3 Rs: Reproducibility, replication and robustness
+
+
 
 
 ## Glossary of terms
