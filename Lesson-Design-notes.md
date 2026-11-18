@@ -110,15 +110,16 @@ After following this episode, learners will be able to:
 #### Introduction: FAIR, Open Science and Research Integrity
 
 - Exercise 1: Think, Pair, Share - What is FAIR?
-
 - Exercise 2: Discussion - Similarities and differences between Open Science and FAIR
-
 - Exercise 3: Discussion - How does FAIR and Open science support research integrity?
 
 #### The 3 Rs: Reproducibility, replication and robustness
 
+- Exercise 1: Match terms to definitions
+- Exercise 2: Discussion - 3Rs and research integrity
+- Exercise 3: Bouncing - factors leading to lack of reproducibility
+
 ### Examples before exercises
-FIXME use this space to make some notes about examples/narrative you could use to demonstrate the skills/teach the knowledge that learners will need to complete the exercise(s) you designed above. 
 
 #### Introduction: FAIR, Open Science and Research Integrity
 
