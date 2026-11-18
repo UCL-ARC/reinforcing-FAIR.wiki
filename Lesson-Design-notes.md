@@ -107,6 +107,11 @@ After following this episode, learners will be able to:
 ## Designing Exercises
 FIXME use the space below to draft exercises to help you assess learners' progress towards the objectives you defined for your episode.
 
+### Exercises
+
+#### Introduction: FAIR, Open Science and Research Integrity
+
+##### Exercise 1: Think, Pair, Share - What is FAIR?
 
 ### Examples before exercises
 FIXME use this space to make some notes about examples/narrative you could use to demonstrate the skills/teach the knowledge that learners will need to complete the exercise(s) you designed above. 
