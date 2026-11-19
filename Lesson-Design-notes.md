@@ -53,9 +53,8 @@ The narrative will be based around a biomedical research study to align with the
 1. Introduction: FAIR, Open Science and Research Integrity
 2. The 3 Rs: Reproducibility, replication and robustness
 3. FAIR Data
-4. FAIR Software
-5. FAIR Methods
-6. Summary
+4. FAIR Methods and Software
+5. Summary
 
 ### Episode Learning Objectives
 
@@ -82,24 +81,20 @@ After following this episode, learners will be able to:
 * Evaluate the FAIRness of a data set
 * Assess the FAIRness of their data
 
-#### FAIR Software
+#### FAIR Methods and Software
 After following this episode, learners will be able to:
- 
-* Describe what makes software FAIR
-* Evaluate the FAIRness of a software repositoty
-* Assess the FAIRness of their software
-
-#### FAIR Methods
-After following this episode, learners will be able to:
- 
 * Describe what makes methods FAIR
 * Describe pre-registration
 * Explain how pre-registration can support research integrity and the 3Rs
+* Describe what makes software FAIR
+* Evaluate the FAIRness of a software repository
+* Assess the FAIRness of their software
+
 
 #### Summary
 After following this episode, learners will be able to:
  
-* Explain the phrase "as closed as neccessary, as open as possible"
+* Explain the phrase "as closed as necessary, as open as possible"
 * Identify steps on how to improve the FAIRness of their data, software and methods
 
 
@@ -119,6 +114,22 @@ After following this episode, learners will be able to:
 - Exercise 2: Discussion - 3Rs and research integrity
 - Exercise 3: Bouncing - factors leading to lack of reproducibility
 
+#### FAIR Data
+- Exercise 1: Discussion - What makes data FAIR?
+- Exercise 2: Evaluate a data set
+- Exercise 3: Reflection task - how FAIR is your data?
+
+#### FAIR Methods and Software
+- Exercise 1: Discussion: Pros and cons of pre-registration
+- Exercise 2: Discussion: How does is FAIR software different to FAIR data?
+- Exercise 3: Evaluate a repo?
+- Exercise 4: Reflection task - how FAIR are your methods and software?
+
+#### Summary
+- Exercise 1: Retraction case study
+- Exercise 2: Think, pair, share - "as closed as necessary, as open as possible"
+- Exercise 3: Postcard to future self - FAIR actions committed to, revisit in 6 weeks
+
 ### Examples before exercises
 
 #### Introduction: FAIR, Open Science and Research Integrity
@@ -132,11 +143,39 @@ After following this episode, learners will be able to:
 - UK RIO research integrity framework
 - Exercise 3
 
-
 #### The 3 Rs: Reproducibility, replication and robustness
+- Discussion of terms
+- Exercise 1
+- Revisit  Honesty and Transparency 
+- Exercise 2
+- Introduction to replication crisis & retraction rates
+- Exercise 3 
 
+#### FAIR Data
+- Revisit definition of FAIR
+- Exercise 1
+- A FAIR data checklist? - repositories, meta data, DOIs, file formats
+- Exercise 2
+- FAIR but not open
+- Exercise 3
 
+#### FAIR Methods and Software
+- Honesty and FAIR methods
+- Exercise 1
+- Why make software FAIR?
+- Exercise 2
+- FAIR software checklist
+- Exercise 3
+- Open software and Transparency
+- Exercise 4
 
+#### Summary
+- revisit FAIR and research integrity
+- Exercise 1
+- FAIR vs open revisited
+- Exercise 2
+- FAIR easy wins
+- Exercise 3
 
 ## Glossary of terms
 FIXME add a list of terms or jargon from your lesson, along with their definitions.
